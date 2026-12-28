@@ -4,6 +4,6 @@
 [PrivacyPolicy](https://aleks69al.github.io/My-projects/PrivacyPolicy.html)
 ### Курс компьютерной грамотности
 Базовый компьютерный курс и продвинутый курс для начинающих и не только.<br/>
-[RuStore](https://www.rustore.ru/catalog/app/com.aleksdev.computertrainingcourse)
+[RuStore](https://www.rustore.ru/catalog/app/com.aleksdev.computertrainingcourse)<br/>
 [PrivacyPolicy](https://github.com/aleks69al/My-projects/blob/main/privacypolicy.html)
 
